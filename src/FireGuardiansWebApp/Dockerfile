@@ -1,4 +1,4 @@
-﻿FROM meshmakers/dotnet_aspnetcore-runtime-node:1.4.0.0 AS base
+﻿FROM meshmakers/dotnet_aspnetcore-runtime-node:1.5.0.0 AS base
 USER $APP_UID
 WORKDIR /app
 EXPOSE 80
